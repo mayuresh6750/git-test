@@ -1,0 +1,170 @@
+2026-05-26 11:23:37 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:23:37 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-1500.00 | Profit target=5000.00
+2026-05-26 11:23:38 | INFO | kite_risk_manager | Live Total P&L: -1579.50
+2026-05-26 11:23:38 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-1579.50
+2026-05-26 11:23:38 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:23:38 | WARNING | kite_risk_manager | API call failed (attempt 1/3): No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:23:40 | WARNING | kite_risk_manager | API call failed (attempt 2/3): No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:23:42 | WARNING | kite_risk_manager | API call failed (attempt 3/3): No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:23:42 | ERROR | kite_risk_manager | Error while exiting positions: No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:23:42 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:23:42 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 11:24:50 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:24:50 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-1500.00 | Profit target=5000.00
+2026-05-26 11:24:51 | INFO | kite_risk_manager | Live Total P&L: -1248.00
+2026-05-26 11:24:56 | INFO | kite_risk_manager | Live Total P&L: -1248.00
+2026-05-26 11:25:01 | INFO | kite_risk_manager | Live Total P&L: -1579.50
+2026-05-26 11:25:01 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-1579.50
+2026-05-26 11:25:01 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:25:01 | WARNING | kite_risk_manager | API call failed (attempt 1/3): No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:25:03 | WARNING | kite_risk_manager | API call failed (attempt 2/3): No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:25:05 | WARNING | kite_risk_manager | API call failed (attempt 3/3): No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:25:05 | ERROR | kite_risk_manager | Error while exiting positions: No IPs configured for this app. Add allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:25:06 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:25:06 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 11:36:27 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:36:27 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-1500.00 | Profit target=5000.00
+2026-05-26 11:36:27 | INFO | kite_risk_manager | Live Total P&L: -1579.50
+2026-05-26 11:36:27 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-1579.50
+2026-05-26 11:36:28 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:36:28 | WARNING | kite_risk_manager | API call failed (attempt 1/3): IP (2409:40c2:4054:95b8:16c:8b10:1b8f:f3f2) is not allowed to place orders for this app. Update allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:36:30 | WARNING | kite_risk_manager | API call failed (attempt 2/3): IP (2409:40c2:4054:95b8:16c:8b10:1b8f:f3f2) is not allowed to place orders for this app. Update allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:36:32 | WARNING | kite_risk_manager | API call failed (attempt 3/3): IP (2409:40c2:4054:95b8:16c:8b10:1b8f:f3f2) is not allowed to place orders for this app. Update allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:36:32 | ERROR | kite_risk_manager | Error while exiting positions: IP (2409:40c2:4054:95b8:16c:8b10:1b8f:f3f2) is not allowed to place orders for this app. Update allowed IPs on the Kite developer console. Learn more - https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip
+2026-05-26 11:36:32 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:36:32 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 11:40:27 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:40:27 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-2000.00 | Profit target=5000.00
+2026-05-26 11:40:27 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:40:32 | INFO | kite_risk_manager | Live Total P&L: -1595.75
+2026-05-26 11:40:38 | INFO | kite_risk_manager | Live Total P&L: -1595.75
+2026-05-26 11:40:43 | INFO | kite_risk_manager | Live Total P&L: -1595.75
+2026-05-26 11:40:48 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:40:53 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:40:58 | INFO | kite_risk_manager | Live Total P&L: -1595.75
+2026-05-26 11:41:03 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:41:08 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:41:13 | INFO | kite_risk_manager | Live Total P&L: -1595.75
+2026-05-26 11:41:19 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:41:24 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:41:29 | INFO | kite_risk_manager | Live Total P&L: -1192.75
+2026-05-26 11:41:34 | INFO | kite_risk_manager | Live Total P&L: -1595.75
+2026-05-26 11:42:49 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:42:49 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-2000.00 | Profit target=5000.00
+2026-05-26 11:42:50 | INFO | kite_risk_manager | Live Total P&L: -2902.25 (mode=m2m, m2m=-2902.25, pnl=-1595.75)
+2026-05-26 11:42:50 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-2902.25
+2026-05-26 11:42:50 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:42:50 | WARNING | kite_risk_manager | API call failed (attempt 1/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 11:42:52 | WARNING | kite_risk_manager | API call failed (attempt 2/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 11:42:54 | WARNING | kite_risk_manager | API call failed (attempt 3/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 11:42:54 | ERROR | kite_risk_manager | Error while exiting positions: Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 11:42:54 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:42:54 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 11:43:15 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:43:15 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-2000.00 | Profit target=5000.00
+2026-05-26 11:43:15 | INFO | kite_risk_manager | Live Total P&L: -2499.25 (mode=m2m, m2m=-2499.25, pnl=-1192.75)
+2026-05-26 11:43:15 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-2499.25
+2026-05-26 11:43:15 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:43:15 | WARNING | kite_risk_manager | API call failed (attempt 1/3): KiteConnect.place_order() got an unexpected keyword argument 'market_protection'
+2026-05-26 11:43:17 | WARNING | kite_risk_manager | API call failed (attempt 2/3): KiteConnect.place_order() got an unexpected keyword argument 'market_protection'
+2026-05-26 11:43:19 | WARNING | kite_risk_manager | API call failed (attempt 3/3): KiteConnect.place_order() got an unexpected keyword argument 'market_protection'
+2026-05-26 11:43:19 | ERROR | kite_risk_manager | Error while exiting positions: KiteConnect.place_order() got an unexpected keyword argument 'market_protection'
+2026-05-26 11:43:20 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:43:20 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 11:43:58 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:43:58 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-2000.00 | Profit target=5000.00
+2026-05-26 11:43:58 | INFO | kite_risk_manager | Live Total P&L: -2902.25 (mode=m2m, m2m=-2902.25, pnl=-1595.75)
+2026-05-26 11:43:58 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-2902.25
+2026-05-26 11:43:58 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:43:58 | ERROR | kite_risk_manager | Non-retryable Kite API error: Market orders without market protection are not allowed via API. Please set market protection or use a Limit order. | Action: Add your public IP in Kite developer app settings.
+2026-05-26 11:43:58 | WARNING | kite_risk_manager | Market order blocked by policy, using LIMIT fallback at 48.15 for NIFTY26MAY24050CE
+2026-05-26 11:43:59 | INFO | kite_risk_manager | Cancelled order: 260526170855618
+2026-05-26 11:43:59 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:43:59 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 11:44:26 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:44:26 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-2000.00 | Profit target=5000.00
+2026-05-26 11:44:26 | INFO | kite_risk_manager | Live Total P&L: -2499.25 (mode=m2m, m2m=-2499.25, pnl=-1192.75)
+2026-05-26 11:44:26 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-2499.25
+2026-05-26 11:44:27 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:44:27 | ERROR | kite_risk_manager | Non-retryable Kite API error: Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 11:44:27 | WARNING | kite_risk_manager | Market order blocked by policy, using LIMIT fallback at 48.15 for NIFTY26MAY24050CE
+2026-05-26 11:44:27 | INFO | kite_risk_manager | Skipping cancel for kill-switch exit order: 260526170857028
+2026-05-26 11:44:27 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:44:27 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 11:46:30 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 11:46:30 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-2000.00 | Profit target=5000.00
+2026-05-26 11:46:31 | INFO | kite_risk_manager | Live Total P&L: -2902.25 (mode=m2m, m2m=-2902.25, pnl=-1595.75)
+2026-05-26 11:46:31 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-2902.25
+2026-05-26 11:46:31 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24050CE qty=65 product=NRML
+2026-05-26 11:46:31 | ERROR | kite_risk_manager | Non-retryable Kite API error: Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 11:46:31 | WARNING | kite_risk_manager | Market order blocked by policy, using LIMIT fallback at 48.15 for NIFTY26MAY24050CE
+2026-05-26 11:46:31 | INFO | kite_risk_manager | Skipping cancel for kill-switch exit order: 260526170857028
+2026-05-26 11:46:31 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 11:46:31 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 12:12:13 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 12:12:13 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-2000.00 | Profit target=5000.00
+2026-05-26 12:12:13 | INFO | kite_risk_manager | Live Total P&L: -3770.00 (mode=m2m, m2m=-3770.00, pnl=-2463.50)
+2026-05-26 12:12:13 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-3770.00
+2026-05-26 12:12:13 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24000PE qty=65 product=NRML
+2026-05-26 12:12:14 | WARNING | kite_risk_manager | API call failed (attempt 1/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:12:16 | WARNING | kite_risk_manager | API call failed (attempt 2/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:12:18 | WARNING | kite_risk_manager | API call failed (attempt 3/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:12:18 | WARNING | kite_risk_manager | Market exit blocked, placing LIMIT fallback at 24.70 for NIFTY26MAY24000PE
+2026-05-26 12:12:18 | INFO | kite_risk_manager | Limit fallback exit order placed for NIFTY26MAY24000PE
+2026-05-26 12:12:18 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 12:12:18 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 12:24:31 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 12:24:31 | INFO | kite_risk_manager | Using live capital 566.45 | Loss limit -283.23 (50.0%) | Profit target 453.16 (80.0%)
+2026-05-26 12:24:31 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-283.23 | Profit target=453.16
+2026-05-26 12:24:31 | INFO | kite_risk_manager | Live Total P&L: -3542.50 (mode=m2m, m2m=-3542.50, pnl=-2236.00)
+2026-05-26 12:24:31 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-3542.50
+2026-05-26 12:24:32 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24000PE qty=65 product=NRML
+2026-05-26 12:24:32 | WARNING | kite_risk_manager | API call failed (attempt 1/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:24:34 | WARNING | kite_risk_manager | API call failed (attempt 2/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:24:36 | WARNING | kite_risk_manager | API call failed (attempt 3/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:24:36 | WARNING | kite_risk_manager | Market exit blocked, placing LIMIT fallback at 27.50 for NIFTY26MAY24000PE
+2026-05-26 12:24:36 | INFO | kite_risk_manager | Limit fallback exit order placed for NIFTY26MAY24000PE
+2026-05-26 12:24:36 | INFO | kite_risk_manager | Skipping cancel for kill-switch exit order: 260526171001191
+2026-05-26 12:24:36 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 12:24:36 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 12:26:39 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 12:26:39 | INFO | kite_risk_manager | Using live capital 566.45 | Loss limit -283.23 (50.0%) | Profit target 453.16 (80.0%)
+2026-05-26 12:26:39 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-283.23 | Profit target=453.16
+2026-05-26 12:26:39 | INFO | kite_risk_manager | Live Total P&L: -3789.50 (mode=m2m, m2m=-3789.50, pnl=-2483.00)
+2026-05-26 12:26:39 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-3789.50
+2026-05-26 12:26:39 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24000PE qty=65 product=NRML
+2026-05-26 12:26:39 | WARNING | kite_risk_manager | API call failed (attempt 1/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:26:42 | WARNING | kite_risk_manager | API call failed (attempt 2/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:26:44 | WARNING | kite_risk_manager | API call failed (attempt 3/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:26:44 | WARNING | kite_risk_manager | Market exit blocked, placing LIMIT fallback at 27.50 for NIFTY26MAY24000PE
+2026-05-26 12:26:44 | INFO | kite_risk_manager | Limit fallback exit order placed for NIFTY26MAY24000PE
+2026-05-26 12:26:44 | INFO | kite_risk_manager | Skipping cancel for kill-switch exit order: 260526171001191
+2026-05-26 12:26:44 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 12:26:44 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 12:27:21 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 12:27:22 | INFO | kite_risk_manager | Using live capital 566.45 | Loss limit -283.23 (50.0%) | Profit target 453.16 (80.0%)
+2026-05-26 12:27:22 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-283.23 | Profit target=453.16
+2026-05-26 12:27:22 | INFO | kite_risk_manager | Live Total P&L: -3789.50 (mode=m2m, m2m=-3789.50, pnl=-2483.00)
+2026-05-26 12:27:22 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-3789.50
+2026-05-26 12:27:22 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24000PE qty=65 product=NRML
+2026-05-26 12:27:22 | WARNING | kite_risk_manager | API call failed (attempt 1/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:27:24 | WARNING | kite_risk_manager | API call failed (attempt 2/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:27:26 | WARNING | kite_risk_manager | API call failed (attempt 3/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:27:26 | WARNING | kite_risk_manager | Market exit blocked, placing LIMIT fallback at 23.90 for NIFTY26MAY24000PE
+2026-05-26 12:27:26 | INFO | kite_risk_manager | Limit fallback exit order placed for NIFTY26MAY24000PE
+2026-05-26 12:27:26 | INFO | kite_risk_manager | Skipping cancel for kill-switch exit order: 260526171001191
+2026-05-26 12:27:26 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 12:27:26 | INFO | kite_risk_manager | Risk manager stopped.
+2026-05-26 12:41:00 | INFO | kite_risk_manager | Initializing Zerodha risk manager...
+2026-05-26 12:41:01 | INFO | kite_risk_manager | Using open-trade invested amount 1686.75 | Loss limit -843.38 (50.0%) | Profit target 1349.40 (80.0%)
+2026-05-26 12:41:01 | INFO | kite_risk_manager | Starting live P&L monitor. Loss limit=-843.38 | Profit target=1349.40
+2026-05-26 12:41:01 | INFO | kite_risk_manager | Live Total P&L: -3633.50 (mode=m2m, m2m=-3633.50, pnl=-2327.00)
+2026-05-26 12:41:01 | CRITICAL | kite_risk_manager | KILL SWITCH TRIGGERED: Daily loss limit reached | P&L=-3633.50
+2026-05-26 12:41:01 | INFO | kite_risk_manager | Exiting position: NFO NIFTY26MAY24000PE qty=65 product=NRML
+2026-05-26 12:41:01 | WARNING | kite_risk_manager | API call failed (attempt 1/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:41:03 | WARNING | kite_risk_manager | API call failed (attempt 2/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:41:05 | WARNING | kite_risk_manager | API call failed (attempt 3/3): Market orders without market protection are not allowed via API. Please set market protection or use a Limit order.
+2026-05-26 12:41:05 | WARNING | kite_risk_manager | Market exit blocked, placing LIMIT fallback at 27.60 for NIFTY26MAY24000PE
+2026-05-26 12:41:06 | INFO | kite_risk_manager | Limit fallback exit order placed for NIFTY26MAY24000PE
+2026-05-26 12:41:06 | WARNING | kite_risk_manager | Telegram token/chat id missing. Skipping Telegram alert.
+2026-05-26 12:41:06 | INFO | kite_risk_manager | Risk manager stopped.
